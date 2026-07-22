@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "factory-four-cut-photo",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-07-14",
+  "workers_dev": true,
+  "r2_buckets": [
+    {
+      "binding": "PHOTOS",
+      "bucket_name": "factory-four-cut-photos",
+    },
+  ],
+}
